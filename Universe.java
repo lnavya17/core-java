@@ -3,6 +3,13 @@ class Universe {
     String universeAge;
     String expansionRate;
     Earth earth;
+	
+	public Universe(int galaxyCount, String universeAge, String expansionRate, Earth earth){
+		this.galaxyCount = galaxyCount;
+		this.universeAge = universeAge;
+		this.expansionRate = expansionRate;
+		this.earth = earth;
+	}
 
     public void getUniverseDetails() {
         System.out.println("Age of Universe: " + universeAge);

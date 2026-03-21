@@ -3,6 +3,13 @@ class Museum {
     String museumName;
     String securityLevel;
     Diamond diamond;
+	
+	public Museum(int museumId, String museumName, String securityLevel, Diamond diamond){
+		this.museumId = museumId;
+		this.museumName = museumName;
+		this.securityLevel = securityLevel;
+		this.diamond = diamond;
+	}
 
     public void getMuseumDetails() {
         System.out.println("Museum ID: " + museumId);

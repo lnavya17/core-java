@@ -3,6 +3,13 @@ class NewsPaper {
     String publicationName;
     String language;
     Article article;
+	
+	public NewsPaper(int paperId, String publicationName, String language, Article article){
+		this.paperId = paperId;
+		this.publicationName = publicationName;
+		this.language = language;
+		this.article = article;
+	}
 
     public void getNewsPaperDetails() {
         System.out.println("Paper ID: " + paperId);

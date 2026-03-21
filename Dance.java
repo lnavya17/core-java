@@ -3,6 +3,13 @@ class Dance {
     String performerName;
     String duration;
     Form form;
+	
+	public Dance(int danceId, String performerName, String duration, Form form){
+		this.danceId = danceId;
+		this.performerName = performerName;
+		this. duration = duration;
+		this.form = form;
+	}
 
     public void getDanceDetails() {
         System.out.println("Dance ID: " + danceId);

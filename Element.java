@@ -2,6 +2,12 @@ class Element {
     String elementName;
     int atomicNumber;
     double atomicWeight;
+	
+	public Element(String elementName, int atomicNumber, double atomicWeight){
+		this.elementName = elementName;
+		this.atomicNumber = atomicNumber;
+		this.atomicWeight = atomicWeight;
+	}
 
     public void getElementDetails() {
         System.out.println("Element: " + elementName);

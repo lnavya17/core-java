@@ -2,6 +2,12 @@ class Profile {
     String headline;
     String skills; 
     int connections;
+	
+	public Profile(String headline, String skills, int connections){
+		this.headline = headline;
+		this.skills = skills;
+		this.connections = connections;
+	}
 
     public void getProfileDetails() {
         System.out.println("Headline: " + headline);

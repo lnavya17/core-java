@@ -3,6 +3,13 @@ class Tv {
     String brand;
     String displayType;
     Channel channel;
+	
+	public Tv(int tvId, String brand, String displayType, Channel channel){
+		this.tvId = tvId;
+		this.brand = brand;
+		this.displayType = displayType;
+		this.channel = channel;
+	}
 
     public void getTvDetails() {
         System.out.println("TV ID: " + tvId);

@@ -3,6 +3,13 @@ class Groww {
     String accountStatus; 
     String investmentType; 
     Stock stock;
+	
+	public Groww(int userId, String accountStatus, String investmentType, Stock stock){
+		this.userId = userId;
+		this.accountStatus = accountStatus;
+		this.investmentType = investmentType;
+		this.stock = stock;
+	}
 
     public void getGrowwDetails() {
         System.out.println("User ID: " + userId);

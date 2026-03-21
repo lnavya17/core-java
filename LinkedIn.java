@@ -3,6 +3,13 @@ class LinkedIn {
     String accountType;
     String lastActive;
     Profile profile;
+	
+	public LinkedIn(int userId, String accountType, String lastActive, Profile profile){
+		this.userId = userId;
+		this.accountType = accountType;
+		this.lastActive = lastActive;
+		this.profile = profile;
+	}
 
     public void getLinkedInDetails() {
         System.out.println("User ID: " + userId);

@@ -3,6 +3,13 @@ class Government {
     String state;
     String partyInPower;
     Policy policy;
+	
+	public Government(int governmentId, String state, String partyInPower, Policy policy){
+		this.governmentId = governmentId;
+		this.state = state;
+		this.partyInPower = partyInPower;
+		this.policy = policy;
+	}
 
     public void getGovernmentDetails() {
         System.out.println("Gov ID: " + governmentId);

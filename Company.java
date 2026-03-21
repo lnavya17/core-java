@@ -3,6 +3,13 @@ class Company {
     String companyName;
     String domain;
     Project project;
+	
+	public Company(int companyId, String companyName, String domain, Project project){
+		this.companyId = companyId;
+		this.companyName = companyName;
+		this.domain = domain;
+		this.project = project;
+	}
 
     public void getCompanyDetails() {
         System.out.println("Company ID: " + companyId);

@@ -3,6 +3,13 @@ class Wonderla {
     String location;
     String timeSlot;
     LazyPool lazyPool;
+	
+	public Wonderla(int ticketId, String location, String timeSlot, LazyPool lazyPool){
+		this.ticketId = ticketId;
+		this.location = location;
+		this.timeSlot = timeSlot;
+		this.lazyPool = lazyPool;
+	}
 
     public void getWonderlaDetails() {
         System.out.println("Ticket ID: " + ticketId);

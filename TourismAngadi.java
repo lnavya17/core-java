@@ -3,6 +3,13 @@ class TourismAngadi {
     String customerName;
     String travelMode;
     Package packageInfo;
+	
+	public TourismAngadi(int bookingId, String customerName, String travelMode, Package packageInfo){
+		this.bookingId = bookingId;
+		this.customerName = customerName;
+		this.travelMode = travelMode;
+		this.packageInfo = packageInfo;
+	}
 
     public void getTourismDetails() {
         System.out.println("Booking ID: " + bookingId);

@@ -1,7 +1,13 @@
 class Stock {
     String stockTicker;
     double currentPrice;
-    String sector; // e.g., IT, Banking, Energy
+    String sector; 
+	
+	public Stock(String stockTicker, double currentPrice, String sector){
+		this.stockTicker = stockTicker;
+		this.currentPrice = currentPrice;
+		this.sector = sector;
+	}
 
     public void getStockDetails() {
         System.out.println("Ticker: " + stockTicker);

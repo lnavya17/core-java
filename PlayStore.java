@@ -3,6 +3,13 @@ class PlayStore {
     String category; 
     double rating;
     Application application;
+	
+	public PlayStore(int storeId, String category, double rating, Application application){
+		this.storeId = storeId;
+		this.category = category;
+		this.rating = rating;
+		this.application = application;
+	}
 
     public void getPlayStoreDetails() {
         System.out.println("Store ID: " + storeId);

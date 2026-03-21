@@ -3,6 +3,13 @@ class Ipl {
     String teamName;
     String homeGround;
     Player player;
+	
+	public Ipl(int teamId, String teamName, String homeGround, Player player){
+		this.teamId = teamId;
+		this.teamName = teamName;
+		this.homeGround = homeGround;
+		this.player = player;
+	}
 
     public void getIplDetails() {
         System.out.println("Team ID: " + teamId);
