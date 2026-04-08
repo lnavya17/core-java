@@ -1,34 +1,35 @@
 class UserAccount{
-	private int userID;
-	private String userName;
-	private long phoneNo;
+	private String firstName;
+	private String lastName;
+	private String email;
 	private String password;
+	private String confirm;
+	private long contactNo;
 	private String dob;
 	private String gender;
-	private String bio;
 	
-	public void setUserId(int userID){
-		this.userID = userID;
+	public void setFirstName(String firstName){
+		this.firstName = firstName;
 	}
 	
-	public int getUserId(){
-		return this.userID;
+	public String getFirstName(){
+		return this.firstName;
 	}
 	
-	public void setUserName(String userName){
-		this.userName = userName;
+	public void setLastName(String lastName){
+		this.lastName = lastName;
 	}
 	
-	public String getUserName(){
-		return this.userName;
+	public String getLastName(){
+		return this.lastName;
 	}
 	
-	public void setPhoneNo(long phoneNo){
-		this.phoneNo = phoneNo;
+	public void setEmail(String email){
+		this.email = email;
 	}
 	
-	public long getPhoneNo(){
-		return this.phoneNo;
+	public String getEmail(){
+		return this.email;
 	}
 	
 	public void setPassword(String password){
@@ -39,11 +40,27 @@ class UserAccount{
 		return this.password;
 	}
 	
-	public void setdob(String dob){
+	public void setConfirm(String confirm){
+		this.confirm = confirm;
+	}
+	
+	public String getConfirm(){
+		return this.confirm;
+	}
+	
+	public void setContactNo(long contactNo){
+		this.contactNo = contactNo;
+	}
+	
+	public long getContactNo(){
+		return this.contactNo;
+	}
+	
+	public void setDob(String dob){
 		this.dob = dob;
 	}
 	
-	public String getdob(){
+	public String getDob(){
 		return this.dob;
 	}
 	
@@ -55,11 +72,4 @@ class UserAccount{
 		return this.gender;
 	}
 	
-	public void setBio(String bio){
-		this.bio = bio;
-	}
-	
-	public String getBio(){
-		return this.bio;
-	}
 }
